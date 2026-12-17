@@ -1,5 +1,5 @@
 # Stage 1: Builder
-FROM ghcr.io/squidfunk/mkdocs-material:9.8.2 AS BUILDER
+FROM ghcr.io/squidfunk/mkdocs-material:9.8.3 AS BUILDER
 WORKDIR /app
 
 ENV CI=true
